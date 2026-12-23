@@ -6,6 +6,8 @@ chat assistants, retrieval, agents with tools, and local models in a homelab.
 Inside: 30 lessons, 6 threat write-ups with drills and quizzes, 2 guided labs, 6 role tracks, a final exam and a
 printable practice certificate.
 
+**Live demo:** https://hnic29.github.io/bellhomelab-honeypot/
+
 ## Run it
 
 ```bash

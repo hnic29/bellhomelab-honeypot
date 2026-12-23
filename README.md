@@ -53,6 +53,10 @@ src/
   styles.css      design tokens and components
 ```
 
+## How it is built
+
+Setup, testing, publishing and rollback steps are in [docs/SOP.md](docs/SOP.md).
+
 ## Notes
 
 The bot game and the terminals are simulations with scripted behavior. Nothing runs on your machine and no real system

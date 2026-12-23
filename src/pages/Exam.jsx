@@ -13,9 +13,9 @@ function Certificate({ pct }) {
       <div className="cert">
         <svg width="56" height="56" viewBox="0 0 32 32" aria-hidden="true">
           <path d="M16 2 28 9v14l-12 7L4 23V9z" fill="#FFB627" stroke="#1D1A39" strokeWidth="2" strokeLinejoin="round" />
-          <circle cx="16" cy="16" r="4.5" fill="#1D1A39" />
+          <g fill="#1D1A39" stroke="#1D1A39" strokeWidth="1.3" strokeLinecap="round"><path d="M16 14.5 9.5 10M16 14.5 22.5 10M16 14.5V7.2" fill="none" /><circle cx="9.5" cy="10" r="1.3" /><circle cx="22.5" cy="10" r="1.3" /><circle cx="16" cy="7.2" r="1.3" /><circle cx="16" cy="14.5" r="3.2" stroke="none" /><path d="M14.4 16.6 13.3 23h5.4l-1.1-6.4z" stroke="none" /></g>
         </svg>
-        <p className="muted">BellHomelab Honeypot certifies that</p>
+        <p className="muted">BelleHomelab Honeypot certifies that</p>
         <p className="name">{name || 'Your name here'}</p>
         <p className="prose">
           completed the AI security foundations course and passed the final exam with a score of {pct}%.

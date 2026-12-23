@@ -60,10 +60,10 @@ export default function App() {
           <a className="brand" href="#/">
             <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
               <path d="M16 2 28 9v14l-12 7L4 23V9z" fill="#FFB627" />
-              <circle cx="16" cy="16" r="4.5" fill="#1D1A39" />
+              <g fill="#1D1A39" stroke="#1D1A39" strokeWidth="1.3" strokeLinecap="round"><path d="M16 14.5 9.5 10M16 14.5 22.5 10M16 14.5V7.2" fill="none" /><circle cx="9.5" cy="10" r="1.3" /><circle cx="22.5" cy="10" r="1.3" /><circle cx="16" cy="7.2" r="1.3" /><circle cx="16" cy="14.5" r="3.2" stroke="none" /><path d="M14.4 16.6 13.3 23h5.4l-1.1-6.4z" stroke="none" /></g>
             </svg>
             <div>
-              <b>BellHomelab</b>
+              <b>BelleHomelab</b>
               <span>Honeypot: AI security training</span>
             </div>
           </a>

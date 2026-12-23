@@ -1,4 +1,4 @@
-// BellHomelab Honeypot course content. All text here is original to this project.
+// BelleHomelab Honeypot course content. All text here is original to this project.
 import { MODULES_A } from './content/modules-a.js'
 import { MODULES_B } from './content/modules-b.js'
 

@@ -251,5 +251,5 @@ a.pop:active, button.pop:active { transform: translate(3px, 3px); box-shadow: 1p
   .side, .noprint, .toast { display: none !important; }
   .shell { display: block; }
   main { padding: 0; }
-  .cert { box-shadow: none; }
+  .cert { box-shadow: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }

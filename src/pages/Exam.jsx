@@ -63,14 +63,14 @@ export default function Exam() {
   if (stage === 'intro')
     return (
       <div className="page">
-        <div className="head">
+        <div className="head noprint">
           <h1>Final exam</h1>
           <p className="lede">
             {total} scenario questions covering the whole course. Score {PASS_MARK}% or more to pass, earn {XP.exam} XP and
             unlock your certificate. Retake it as often as you like.
           </p>
         </div>
-        <div className="row">
+        <div className="row noprint">
           <button className="btn" onClick={start}>
             {best === undefined ? 'Start the exam' : 'Retake the exam'}
           </button>
@@ -120,7 +120,7 @@ export default function Exam() {
   const passed = pct >= PASS_MARK
   return (
     <div className="page">
-      <div className="head">
+      <div className="head noprint">
         <h1>{passed ? `Passed with ${pct}%.` : `${pct}%. Not there yet.`}</h1>
         <p className="lede">
           {score} of {total} correct.{' '}

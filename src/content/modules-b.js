@@ -1,4 +1,4 @@
-// Modules 4 to 6. Original BelleHomelab Honeypot course text.
+// Modules 4 to 6. Original BellHomelab Honeypot course text.
 export const MODULES_B = [
   {
     id: 4, tag: 'INTERMEDIATE', title: 'Security basics for AI', hours: 5,

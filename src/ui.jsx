@@ -14,7 +14,7 @@ export const ATTACK_ICONS = {
 }
 
 // ---- Progress, saved in the browser -----------------------------------------
-const KEY = 'bellehomelab-honeypot-v1'
+const KEY = 'bellhomelab-honeypot-v1'
 const load = () => {
   try {
     return JSON.parse(localStorage.getItem(KEY)) || {}

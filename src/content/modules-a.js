@@ -1,4 +1,4 @@
-// Modules 1 to 3. Original BelleHomelab Honeypot course text.
+// Modules 1 to 3. Original BellHomelab Honeypot course text.
 export const MODULES_A = [
   {
     id: 1, tag: 'BEGINNER', title: 'How AI actually works', hours: 3,

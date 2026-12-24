@@ -62,9 +62,3 @@ Setup, testing, publishing and rollback steps are in [docs/SOP.md](docs/SOP.md).
 The bot game and the terminals are simulations with scripted behavior. Nothing runs on your machine and no real system
 is touched. Get authorization before testing any system you do not own. Regulatory dates and framework editions
 change, so confirm them at the source before relying on a lesson.
-
-## Credit
-
-The idea of a single-page AI security course with lessons, labs, tracks and an exam was sparked by
-[AI·SEC·ACADEMY](https://github.com/joserodriguezthe1/AI-Security-Training-Platform). The code, design, course text,
-labs and questions in this project were written new.
